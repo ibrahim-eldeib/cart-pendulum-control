@@ -1,0 +1,59 @@
+# ---- MATLAB / Simulink generated files ----
+slprj/
+*.slxc
+*.slx.r20*
+*.asv
+*.autosave
+*.mex*
+codegen/
+
+# ---- Backups and scratch ----
+Simscape/backup_before_path_fix/
+**/_to_delete/
+
+# ---- Archives (duplicates of folders in the repo) and third-party installers ----
+*.zip
+installaddon.m
+
+# ---- Unrelated coursework ----
+Matlab/Assignment_1/
+
+# ---- Superseded drafts (final versions are kept) ----
+Report/IEEE_paper.*
+Report/IEEE_paper_v2.*
+Report/report.tex
+Report/report.pdf
+Report/title_page.tex
+Report/Cart_Pendulum_Presentation.pptx
+Report/Cart_Pendulum_Presentation_v3.pptx
+Matlab/report.pdf
+Matlab/Pendulum.avi
+
+# ---- LaTeX build output ----
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# ---- Office / OS / editor ----
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+__pycache__/
+
+# ---- Personal details (student ID on the cover page) ----
+Report/report_cover.tex
+Report/report_cover.pdf
+Report/Cart_Pendulum_Report_final.pdf
+
+# ---- Report, slides and slide assets (kept locally, not in the repo) ----
+Report/
+Media/deck_v2/
+Matlab/_archive/report.tex
